@@ -1,0 +1,139 @@
+PRODUCT MANUAL: SMART WATCH MODEL X-2024
+
+Table of Contents
+1. Getting Started
+2. Basic Operations
+3. Advanced Features
+4. Troubleshooting
+5. Specifications
+
+---
+
+1. GETTING STARTED
+
+1.1 Unboxing
+Your Smart Watch X-2024 comes with:
+- Smart Watch device
+- Magnetic charging cable
+- Quick start guide
+- Warranty card
+
+1.2 Initial Setup
+1. Charge your watch for at least 2 hours before first use
+2. Press and hold the side button for 3 seconds to power on
+3. Download the "WatchConnect" app on your smartphone (iOS 12+ or Android 8+)
+4. Open the app and follow the pairing instructions
+5. Create your user profile in the app
+
+1.3 Charging
+- Use the included magnetic charging cable
+- Charging time: approximately 2 hours for full charge
+- Battery life: up to 5 days with normal use
+- Low battery indicator appears at 20% remaining
+
+---
+
+2. BASIC OPERATIONS
+
+2.1 Navigation
+- Swipe up: View notifications
+- Swipe down: Access quick settings
+- Swipe left/right: Navigate between watch faces
+- Press side button: Return to home screen
+
+2.2 Fitness Tracking
+- Heart rate monitoring: Automatic throughout the day, manual on-demand
+- Step counting: Active 24/7, view in Activity app
+- Sleep tracking: Automatic when worn during sleep
+- Workout modes: 20+ modes including running, cycling, swimming
+
+2.3 Notifications
+- Receive calls, texts, and app notifications on your watch
+- Customize which apps can send notifications in WatchConnect app
+- Dismiss notifications by swiping left
+
+---
+
+3. ADVANCED FEATURES
+
+3.1 Health Monitoring
+- Continuous heart rate monitoring
+- Blood oxygen (SpO2) measurement
+- Stress level monitoring
+- Menstrual cycle tracking (women's health)
+- View all health data in WatchConnect app
+
+3.2 Smart Features
+- Voice assistant integration (Siri, Google Assistant)
+- Music control: Play/pause, skip tracks from watch
+- Weather updates: Real-time weather information
+- Find Phone: Make your phone ring even if on silent
+
+3.3 Customization
+- 50+ watch faces available in WatchConnect app
+- Customize complications (widgets) on watch face
+- Adjust brightness, text size, and haptics in Settings
+
+---
+
+4. TROUBLESHOOTING
+
+4.1 Watch Won't Turn On
+- Ensure watch is charged (connect to charger)
+- Try holding side button for 10 seconds to force restart
+- If issue persists, contact support
+
+4.2 Connection Issues
+- Ensure phone Bluetooth is enabled
+- Restart both watch and phone
+- Unpair and re-pair in WatchConnect app
+- Check that both devices are within 10 meters
+
+4.3 Battery Draining Quickly
+- Reduce screen brightness
+- Disable unnecessary notifications
+- Turn off always-on display if enabled
+- Check for firmware updates in WatchConnect app
+
+4.4 Heart Rate Not Working
+- Ensure watch band is snug but comfortable
+- Clean sensors on back of watch
+- Ensure watch is positioned correctly on wrist
+
+---
+
+5. SPECIFICATIONS
+
+- Display: 1.4" AMOLED touchscreen, 400x400 resolution
+- Battery: 300mAh, up to 5 days battery life
+- Water Resistance: 5 ATM (swimming approved)
+- Connectivity: Bluetooth 5.2, Wi-Fi
+- Sensors: Heart rate, SpO2, Accelerometer, Gyroscope, GPS
+- Operating System: WatchOS 4.0
+- Compatible: iOS 12+, Android 8+
+- Dimensions: 42mm x 42mm x 11mm
+- Weight: 35g
+
+---
+
+WARRANTY INFORMATION
+
+Your Smart Watch X-2024 is covered by a 1-year limited warranty against manufacturing defects. The warranty does not cover damage from accidents, water damage beyond rated specifications, or normal wear and tear.
+
+For warranty claims, contact:
+- Email: warranty@company.com
+- Phone: 1-800-WARRANTY
+- Include: Serial number (found in Settings > About) and proof of purchase
+
+---
+
+SUPPORT
+
+For technical support:
+- Email: tech@company.com
+- Phone: 1-800-TECH-SUP
+- Online: support.company.com
+- Live Chat: Available in WatchConnect app
+
+Hours: Monday-Friday 9 AM - 6 PM EST
+

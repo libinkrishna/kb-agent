@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Chroma DB - vector database storage
+chroma_db/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# Data - exclude uploaded files, but keep sample docs structure
+data/*.pdf
+data/*.txt
+data/*.md
+!data/sample_docs/*.pdf
+!data/sample_docs/*.txt
+!data/sample_docs/*.md
+
+# Secrets and environment variables
+*.env
+.env
+.env.local
+.env.*.local
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Cache directories
+.cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.cover
+
+# Jupyter Notebooks (if any)
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
